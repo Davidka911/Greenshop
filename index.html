@@ -1,55 +1,53 @@
-
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GREENSHOP</title>
+    <title>Inline block</title>
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./fonts/stylesheet.css" />
   </head>
   <body>
-    <div class="register_card">
-      <a href="#" class="close-button">×</a>
-    <form>
-      <h2 class="title">
-        Login | <span>Register</span>
-      </h2>
-      <p class="text">Enter your email and password to register.</p>
-      <div class="form-group"> 
-        <input type="text" id="Username" name="Username" placeholder="Username" />
+    <header class="header">
+      <div class="container">
+        <div class="wrapper">
+          <a href="#" class="logo">
+            <img src="./image/Logo.png" alt="logo"
+          /></a>
+          <nav class="nav">
+            <ul class="menu">
+              <li class="menu-item">
+                <a href="#" class="menu-Link active">Home</a>
+              </li>
+              <li class="menu-item"><a href="#" class="menu-Link">Shop</a></li>
+              <li class="menu-item">
+                <a href="#" class="menu-Link">Plant Care</a>
+              </li>
+              <li class="menu-item"><a href="#" class="menu-Link">Blogs</a></li>
+            </ul>
+          </nav>
+          <a href="#" class="Login">
+            <img src="./image/Logout.png" alt="logout" class="logout" />Login
+          </a>
+        </div>
       </div>
-      <div class="form-group">
-        <input
-        type="text"
-        id="email"
-        name="email"
-        placeholder="Enter your email address"
-      />
-    </div>
-    <div class="form-group">
-      <input type="text" id="password" name="password" placeholder="Password" />
-    </div>
-    <div class="form-group">
-      <input
-        type="text"
-        name="Confirm_password"
-        id="Confirm_password"
-        placeholder="Confirm Password"/>
+    </header>
+    <br />
+    <section class="hero">
+      <div class="hero-content">
+        <p class="title">WELKOME TO GREENSHOP</p>
+        <h1 class="big-title">
+          LET’S MAKE <br />
+          A BETTER <span class="Planet">PLANET</span>
+        </h1>
+        <p class="info">
+          We are an online plant shop offering a wide range of cheap and trendy
+          plants. Use our plants to create an unique Urban Jungle. Order your
+          favorite plants!
+        </p>
+        <a href="#" class="shop">SHOP NOW</a>
       </div>
-      <p>
-        <button type="submit" class="submit-button">Register</button>
-      </p>
-      <div class="social-divider">Or register with</div>
-      <button type="button" class="social-button">
-        <img src="./image/google.png" alt="Group" /> Continue with Google
-      </button>
-      <br /><br />
-      <button type="button" class="social-button">
-        <img src="./image/facebook.png" alt="facebook_1" /> Continue with
-        Facebook
-      </button>
-    </form>
-    <div class="bottom-border"></div>
-    </div>
+      <div class="hero-image"><img src="./image/flowers.png" alt="" /></div>
+    </section>
   </body>
 </html>
