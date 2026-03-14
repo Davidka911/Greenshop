@@ -1,17 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grenshop</title>
-</head>
-<body>
-    <header></header>
-    <main>
-        <section>
-        <h1> </h1>
-        <p> </p>    
-        </section>
-    </main>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greenshop</title>
+    <link href="./fonts/stylesheet.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <aside class="sidebar">
+        <div class="category-box">
+          <h3>Categories</h3>
+          <ul class="categories">
+            <li class="active">House Plants</li>
+            <li>Potter Plants</li>
+            <li>Seeds</li>
+            <li>Small Plants</li>
+            <li>Big Plants</li>
+            <li>Succulents</li>
+            <li>Terrariums</li>
+            <li>Gardening</li>
+            <li>Accessories</li>
+          </ul>
+        </div>
+        <div class="sale-banner">
+          <div class="sale-content">
+            <img src="./images/Super Sale.png" alt="Sale" />
+            <span class="off-text">UP TO 75% OFF</span>
+          </div>
+          <img src="./images/sale_green.png" alt="Plant" />
+        </div>
+      </aside>
+      <main class="shop-content">
+        <header class="filter-nav">
+          <nav class="tabs">
+            <a href="#" class="active">All Plants</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Sale</a>
+          </nav>
+          <div class="sort-by">
+            <span>Short by:</span>
+            <div class="dropdown">
+              <button class="dropbtn">Default sorting ▾</button>
+              <div class="dropdown-content">
+                <a href="#">Price: Low to High</a>
+                <a href="#">Price: High to Low</a>
+                <a href="#">Newest First</a>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="products-grid">
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Barberton_daisy.png" alt="Plant" />
+            </div>
+            <h4>Barberton Daisy</h4>
+            <span class="price">$119.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Begonia.png" alt="Plant" />
+            </div>
+            <h4>Angel Wing Begonia</h4>
+            <span class="price">$169.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/African_violet.png" alt="Plant" />
+            </div>
+            <h4>African Violet</h4>
+            <span class="price">$199.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Spider_lily.png" alt="Plant" />
+            </div>
+            <h4>Beach Spider Lily</h4>
+            <span class="price">$129.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Blushing.png" alt="Plant" />
+            </div>
+            <h4>Blushing Bromeliad</h4>
+            <span class="price">$139.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Aluminum.png" alt="Plant" />
+            </div>
+            <h4>Aluminum Plant</h4>
+            <span class="price">$179.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Bird's.png" alt="Plant" />
+            </div>
+            <h4>Bird's Nest Fern</h4>
+            <span class="price">$99.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Lady_palm.png" alt="Plant" />
+            </div>
+            <h4>Broadleaf Lady Palm</h4>
+            <span class="price">$59.00</span>
+          </div>
+          <div class="product-item">
+            <div class="img-container">
+              <img src="./images/Chinese.png" alt="Plant" />
+            </div>
+            <h4>Chinese Evergreen</h4>
+            <span class="price">$39.00</span>
+          </div>
+        </div>
+        <div class="pagination">
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">4</button>
+          <button class="page-btn">&gt;</button>
+        </div>
+      </main>
+    </div>
+  </body>
 </html>
